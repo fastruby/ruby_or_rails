@@ -9,7 +9,7 @@ Get Daily Puzzles delivered to your preferred server channel with a "Is it Ruby 
 # Requirements
 - PostgreSQL
 - Redis
-- Ruby 3.4.2
+- Ruby 3.4.13
 
 # Set Up
 ```
